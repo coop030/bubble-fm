@@ -47,12 +47,12 @@ function reelSvg(track, p = 0, scene = reelScene(track)) {
   const bottom = R.mixHex(R.hsl(s1[0] + shift, s1[1], s1[2]), space.stops[1], sp);
   const glows = st.blobs.map(([col, x, y, rad, op], i) => glow(col, x + 60 * slow(p, 2, i * 0.37), y + 60 * slow(p, 2, i * 0.37 + 0.25), rad, op)).join('');
 
-  // Sleeve floats gently; the record breathes a little in and out of it while it spins.
+  // Sleeve and record float together, gently; the record only spins, it never moves in or out.
   const fy = 10 * wave(p, 1, scene.ph);
-  const tilt = -5 + 0.8 * wave(p, 1, scene.ph + 0.2);
-  const out = 12 * wave(p, 1, scene.ph + 0.5);
+  const tilt = -5;
+  const out = 0;
   const art = track.coverDataUri;
-  const record = vinylSvg({ id: 'rec', cx: 700 + out, cy: 860 + fy * 0.6, R: 340, rotation: 360 * TURNS() * p, artHref: art, holeColor: bottom });
+  const record = vinylSvg({ id: 'rec', cx: 700 + out, cy: 860 + fy, R: 340, rotation: 360 * TURNS() * p, artHref: art, holeColor: bottom });
   const sleeve = art
     ? sleeveSvg({ id: 'slv', x: 60, y: 540 + fy, size: 640, rotate: tilt, artHref: art })
     : '';
