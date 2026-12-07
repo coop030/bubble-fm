@@ -1,27 +1,13 @@
 {
-  "date": "2026-11-27",
-  "day": 13,
+  "date": "2026-12-01",
+  "day": 14,
   "tracks": [
     {
       "playlist": "breakfast",
-      "title": "16–20",
-      "artist": "Jake Xerxes Fussell",
-      "url": "https://open.spotify.com/track/6DMUmD9dg6H3ODpDmuezrK",
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2730e4f5151800944e848eba547"
-    },
-    {
-      "playlist": "datenight",
-      "title": "Ride or Die",
-      "artist": "Durand Jones & The Indications, Aaron Frazer",
-      "url": "https://open.spotify.com/track/6KNV6L3b7beomEUnzWgw0X",
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273de6c8eddb5cada637afaa082"
-    },
-    {
-      "playlist": "boogie",
-      "title": "Sunlight In My Eyes",
-      "artist": "Mood II Swing",
-      "url": "https://open.spotify.com/track/6qD9C95xb6YFwfrm5o0NqO",
-      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273de048f7cb6450e432b8c4e4a"
+      "title": "Life Happens to Us All",
+      "artist": "Five and Tens",
+      "url": "https://open.spotify.com/track/1MmoBwRhIlC3tllNLxqnEE",
+      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273da8f43e83b5be77f91ad7ab2"
     }
   ]
 }
