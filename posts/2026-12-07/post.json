@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-07",
+  "day": 15,
+  "format": "reel",
+  "published": true,
+  "tracks": [
+    {
+      "id": "1CYxZmTGyguRiD4YR5fjBM",
+      "title": "Romanticising",
+      "artist": "Cara Rose",
+      "url": "https://open.spotify.com/track/1CYxZmTGyguRiD4YR5fjBM",
+      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273c81e132a2563270a6e6f84a3",
+      "playlist": "datenight",
+      "instagram": [
+        "cararosemusic"
+      ]
+    }
+  ],
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "instagramId": null
+}

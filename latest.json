@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-01",
-  "day": 14,
+  "date": "2026-12-07",
+  "day": 15,
   "tracks": [
     {
-      "playlist": "breakfast",
-      "title": "Life Happens to Us All",
-      "artist": "Five and Tens",
-      "url": "https://open.spotify.com/track/1MmoBwRhIlC3tllNLxqnEE",
-      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273da8f43e83b5be77f91ad7ab2"
+      "playlist": "datenight",
+      "title": "Romanticising",
+      "artist": "Cara Rose",
+      "url": "https://open.spotify.com/track/1CYxZmTGyguRiD4YR5fjBM",
+      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273c81e132a2563270a6e6f84a3"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "day": 14,
+  "day": 15,
   "posted": {
     "breakfast": [
       "3KEXmUk5H8I1gkBUT6SUFn",
@@ -45,7 +45,8 @@
       "0mIpT5VijWPv4b9s0K76qA",
       "6dwMebV6lVtwFiecdb8aSD",
       "4KttPrziB8X5vtOr6rb3MK",
-      "6KNV6L3b7beomEUnzWgw0X"
+      "6KNV6L3b7beomEUnzWgw0X",
+      "1CYxZmTGyguRiD4YR5fjBM"
     ]
   },
   "postedKeys": [
@@ -88,7 +89,8 @@
     "jake xerxes fussell|16 20",
     "durand jones|ride or die",
     "mood ii swing|sunlight in my eyes",
-    "five|life happens to us all"
+    "five|life happens to us all",
+    "cara rose|romanticising"
   ],
   "history": [
     {
@@ -229,6 +231,16 @@
       "playlist": "breakfast",
       "tracks": [
         "Five and Tens – Life Happens to Us All"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "day": 15,
+      "instagramId": null,
+      "format": "reel",
+      "playlist": "datenight",
+      "tracks": [
+        "Cara Rose – Romanticising"
       ]
     }
   ]
