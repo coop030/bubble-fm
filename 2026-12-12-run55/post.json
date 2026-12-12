@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "day": 16,
+  "format": "reel",
+  "published": false,
+  "tracks": [
+    {
+      "id": "2bIi576P784e8D08g5EkAD",
+      "title": "Searchin - Jimpster Mix",
+      "artist": "Akabu, Jimpster",
+      "url": "https://open.spotify.com/track/2bIi576P784e8D08g5EkAD",
+      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27349229b18e62b46284cf340ea",
+      "playlist": "boogie",
+      "instagram": [
+        "jimpster_gram"
+      ]
+    }
+  ],
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg"
+}
